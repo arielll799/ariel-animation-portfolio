@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="李若瑶的游戏动画作品集：二维动画、3D 写实与二次元角色动画、像素动画及实习经历。">
+  <meta name="theme-color" content="#090909">
+  <title>李若瑶 · Animation Portfolio</title>
+  <link rel="stylesheet" href="style.css?v=11">
+  <script defer src="portfolio-data.js?v=11"></script>
+  <script defer src="site.js?v=11"></script>
+</head>
+<body>
+  <svg class="symbol-bank" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <clipPath id="intern-sweep" clipPathUnits="objectBoundingBox"><path d="M.56 0H.765C.66.15.61.31.622.50C.637.68.45.79.365 1H.16C.219.806.448.663.451.477C.456.279.414.19.56 0Z"/></clipPath>
+    <symbol id="i-logo" viewBox="0 0 48 48"><path d="M2 10V3h7m37 35v7h-7" fill="none" stroke="#ff0029" stroke-width="3"/><path d="M9 38 22 6h6l13 32h-6l-4-10H16l-4 10Zm9-15h11L24 11Z" fill="#fff"/><path d="M4 33h15l2-5H6Z" fill="#ff0029"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M5 19 19 5M7 5h12v12"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m5 5 14 14M7 19h12V7"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 4 13 8-13 8Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></symbol>
+    <symbol id="i-muted" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Zm13 0 6 6m0-6-6 6"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Zm12-1a5 5 0 0 1 0 8m3-11a9 9 0 0 1 0 14"/></symbol>
+    <symbol id="i-full" viewBox="0 0 24 24"><path d="M9 3H5L3 5v4m12-6h4l2 2v4M3 15v4l2 2h4m12-6v4l-2 2h-4"/></symbol>
+  </svg>
+  <a href="#main" class="skip" data-t="skip">跳到内容</a>
+  <header class="site-head" id="header">
+    <div class="head-inner wrap">
+      <a href="#home" class="brand" aria-label="Animation Portfolio"><svg aria-hidden="true"><use href="#i-logo"/></svg><span>ANIMATION<i>/</i>PORTFOLIO</span></a>
+      <div class="head-actions">
+        <div class="lang" aria-label="Language"><button type="button" data-lang="zh" aria-pressed="true">中</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+        <button type="button" class="icon-btn admin-trigger" data-admin aria-label="Admin"><svg class="icon"><use href="#i-lock"/></svg></button>
+        <button type="button" id="menu-button" class="icon-btn" aria-label="菜单" aria-expanded="false" aria-controls="site-menu"><svg class="icon"><use href="#i-menu"/></svg></button>
+      </div>
+    </div>
+    <nav id="site-menu" class="site-menu" aria-label="主导航" hidden><div class="menu-inner">
+      <a class="menu-row" href="#home"><span class="menu-row-body wrap"><span data-t="home">首页</span><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></span></a>
+      <a class="menu-row" href="#work"><span class="menu-row-body wrap"><span data-t="work">作品</span><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></span></a>
+      <a class="menu-row" href="#internships"><span class="menu-row-body wrap"><span data-t="experience">实习经历</span><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></span></a>
+      <a class="menu-row" href="#profile"><span class="menu-row-body wrap"><span data-t="profileTitle">个人信息与联系</span><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></span></a>
+      <button class="menu-row" type="button" data-admin><span class="menu-row-body wrap"><span>ADMIN</span><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg></span></button>
+    </div></nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <section id="home" class="page">
+      <div class="hero" id="home-hero">
+        <div class="hero-ambient" aria-hidden="true"></div>
+        <div class="wrap hero-inner">
+          <div class="watermark" aria-hidden="true">動<br>画</div>
+          <div class="hero-meta mono"><span>PROD_2026 // SC_001 // TAKE 03</span><span data-t="open">游戏动画作品集</span></div>
+          <h1 class="hero-title" aria-label="Animation Portfolio">
+            <svg viewBox="0 0 900 320" aria-hidden="true"><text x="2" y="142" textLength="792" lengthAdjust="spacingAndGlyphs">ANIMATION</text><circle cx="822" cy="124" r="19"/><text class="outlined" x="2" y="312" textLength="790" lengthAdjust="spacingAndGlyphs">PORTFOLIO</text></svg>
+          </h1>
+          <div class="hero-name" data-name>李若瑶</div>
+          <div class="hero-role mono" data-role>游戏动画师</div>
+          <p class="hero-copy" data-t="claim">赋予角色以灵魂，捕捉运动的纯粹张力。</p>
+          <div class="reel-shell">
+            <div class="reel" id="reel">
+              <video id="reel-video" muted loop playsinline preload="none" poster="assets/work-realistic.jpg" aria-label="动画作品集短片"></video>
+              <div class="reel-shade" aria-hidden="true"></div>
+              <div class="reel-corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+              <div class="reel-meta mono"><span><i></i>REC // <span data-t="reel">作品集短片</span></span><span><span id="timecode">00:00:00</span> · 24FPS</span></div>
+              <div class="reel-controls">
+                <button id="play" type="button" aria-label="播放"><svg class="icon"><use href="#i-play"/></svg></button>
+                <input id="seek" type="range" min="0" max="1000" value="0" aria-label="播放进度">
+                <button id="speed" type="button" aria-label="播放速度">1x</button>
+                <button id="mute" type="button" aria-label="取消静音"><svg class="icon"><use href="#i-muted"/></svg></button>
+                <button id="fullscreen" type="button" aria-label="全屏"><svg class="icon"><use href="#i-full"/></svg></button>
+              </div>
+            </div>
+            <div class="reel-foot mono"><a href="#selected"><svg class="icon"><use href="#i-down"/></svg><span data-t="scroll">向下滚动</span></a><span>SHOWREEL // 2026</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="ticker-window" aria-label="2D Animation / 3D Character / Pixel Art"><div class="ticker"><div class="ticker-track" id="ticker-track" aria-hidden="true"></div></div></div>
+      <section id="selected" class="selected wrap">
+        <div class="section-head"><div><div class="eyebrow mono">01 // SELECTED</div><h2 data-t="selected">精选作品</h2></div><a class="under-link" href="#work"><span data-t="allWork">查看全部作品</span><svg class="icon"><use href="#i-right"/></svg></a></div>
+        <div class="project-list" id="featured"></div>
+      </section>
+      <section class="disciplines" id="portfolio-index" aria-labelledby="portfolio-index-title">
+        <h2 id="portfolio-index-title" class="wrap discipline-head eyebrow mono" data-t="disciplineLabel">02 // 作品与实习</h2>
+        <div id="disciplines"></div>
+      </section>
+      <section class="statement rays" id="home-statement">
+        <div class="wrap ray-content">
+          <div class="eyebrow mono" data-t="statement">03 // 创作宣言</div>
+          <h2><span data-t="claimStart">赋予角色以</span><mark data-t="claimMark">灵魂</mark><span data-t="claimEnd">，捕捉运动的纯粹张力。</span></h2>
+          <p class="statement-en" lang="en">GIVING CHARACTERS A SOUL, CAPTURING THE PURE ENERGY OF MOTION.</p>
+          <a class="white-button" href="#internships"><span data-t="experience">实习经历</span><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a>
+        </div>
+      </section>
+    </section>
+    <section id="work" class="page inner-page wrap" hidden>
+      <div class="eyebrow mono">INDEX // WORK</div>
+      <h1 class="inner-title" id="work-title">全部作品</h1>
+      <div id="filters" class="filters" aria-label="作品分类"></div>
+      <div class="project-list" id="archive"></div>
+    </section>
+    <section id="internships" class="page inner-page internship-page wrap" aria-labelledby="experience-title" hidden>
+      <div class="eyebrow mono">04 // INTERNSHIPS</div>
+      <h1 class="inner-title" id="experience-title" data-t="experience">实习经历</h1>
+      <p class="internship-byline mono"><span data-name>李若瑶</span><span aria-hidden="true"> / </span><span data-role>游戏动画师</span></p>
+      <div id="experience" class="experience">
+        <section class="intern-showcase" id="intern-showcase" aria-labelledby="intern-showcase-label">
+          <div class="intern-top mono"><h2 id="intern-showcase-label" data-t="internProjects">实习项目展示</h2><span class="intern-count" id="intern-count" aria-hidden="true">01 / 02</span></div>
+          <div class="intern-stage" id="intern-stage">
+            <section class="intern-slide pixel-slide" id="intern-pixel" data-slide="0" aria-labelledby="pixel-project-title">
+              <div class="pixel-veil" aria-hidden="true"></div>
+              <div class="pixel-cut" aria-hidden="true"></div>
+              <img class="pixel-logo" id="pixel-logo" alt="" width="630" height="306" loading="lazy">
+              <img class="pixel-hero" id="pixel-hero" alt="" width="428" height="534" loading="lazy">
+              <div class="pixel-intro">
+                <button type="button" id="pixel-start" class="pixel-start" aria-controls="pixel-project-copy" aria-expanded="false">
+                  <img class="pixel-crown" id="pixel-crown" width="480" height="527" alt="" loading="lazy">
+                  <span data-t="pixelStart">点击皇冠，展开项目</span>
+                </button>
+              </div>
+              <div class="pixel-project-copy" id="pixel-project-copy" inert>
+                <div class="pixel-kicker mono">CROWNSTONE SURVIVAL</div>
+                <h3 id="pixel-project-title" data-t="pixelOverview">项目风格概览</h3>
+                <p data-t="pixelCore">2D 像素 · 竖版塔防 + SLG</p>
+                <ul class="pixel-tags" aria-label="项目风格">
+                  <li data-t="pixelMagic">轻魔法</li><li data-t="pixelAvalon">阿瓦隆</li><li data-t="pixelMedieval">中世纪</li>
+                </ul>
+                <div class="pixel-next-actions"><button type="button" class="intern-replay" id="pixel-replay" data-t="internReplay">重播动效</button><button type="button" class="intern-next-action" data-intern-page="1"><span data-t="next3d">下一页：3D 项目</span><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button></div>
+              </div>
+              <img class="pixel-crown pixel-crown-end" id="pixel-crown-end" width="480" height="527" alt="" loading="lazy" aria-hidden="true">
+              <span class="sr-only">Crownstone Survival</span>
+            </section>
+            <section class="intern-slide intern-3d" id="intern-3d" data-slide="1" aria-labelledby="intern-3d-title" hidden>
+              <img id="intern-3d-cover" alt="" loading="lazy">
+              <div class="intern-3d-caption"><div class="eyebrow mono">PROJECT 02 // 3D</div><h3 id="intern-3d-title" data-t="intern3d">3D 实习项目</h3><p data-t="internCover">项目封面</p></div>
+            </section>
+          </div>
+          <div class="intern-nav"><div class="intern-tabs" role="group" id="intern-tabs"><button type="button" data-intern-page="0" aria-controls="intern-pixel" aria-current="true"><span>01</span><span data-t="internPixelTab">像素项目</span></button><button type="button" data-intern-page="1" aria-controls="intern-3d"><span>02</span><span data-t="intern3dTab">3D 项目</span></button></div><div class="intern-arrows" role="group" id="intern-arrows"><button type="button" id="intern-prev" disabled><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button><button type="button" id="intern-next"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button></div></div>
+          <div class="sr-only" id="intern-status" role="status"></div>
+        </section>
+        <div class="timeline-head"><span class="eyebrow mono" aria-hidden="true">TIMELINE // 02</span><h2 id="internship-timeline-title" data-t="timeline">实习履历</h2></div>
+        <ol id="experience-list" class="experience-list" aria-labelledby="internship-timeline-title"></ol>
+      </div>
+    </section>
+    <section id="profile" class="page inner-page profile-page wrap" aria-labelledby="profile-title" hidden>
+      <div class="eyebrow mono">PROFILE // CONTACT</div>
+      <h1 class="inner-title" id="profile-title" data-t="profileTitle">个人信息与联系</h1>
+      <p class="internship-byline mono"><span data-name>李若瑶</span><span aria-hidden="true"> / </span><span data-role>游戏动画师</span></p>
+      <div class="profile-intro" id="profile-intro"></div>
+      <div class="profile-panel"><dl class="profile-facts" id="profile-facts"></dl></div>
+    </section>
+    <section id="project" class="page inner-page wrap" hidden>
+      <a href="#work" id="project-back" class="under-link project-back"><span aria-hidden="true">←</span> <span id="project-back-label">返回作品</span></a>
+      <div id="project-body"></div>
+    </section>
+  </main>
+  <footer class="site-footer rays" id="contact">
+    <div class="wrap ray-content">
+      <div class="eyebrow mono" data-t="open">正在寻找动画师职位</div>
+      <h2>LET'S <span>MOVE</span></h2>
+      <p class="footer-tag" data-t="move">一起让画面动起来</p>
+      <a class="under-link footer-profile" href="#profile"><span data-t="profileTitle">个人信息与联系</span><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a>
+      <div class="socials" id="socials"></div>
+      <div class="imprint mono"><span>© 2026 <span data-name>李若瑶</span> — ANIMATION PORTFOLIO</span><span>FR_0024 // 24FPS // REC</span></div>
+    </div>
+  </footer>
+  <dialog id="art-viewer" class="art-viewer" aria-labelledby="art-caption">
+    <div class="art-shell"><div class="art-tools"><span class="mono" id="art-count"></span><button type="button" id="art-close" class="icon-btn" aria-label="关闭大图"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+    <img id="art-image" alt=""><div class="art-footer"><button type="button" id="art-prev" aria-label="上一张"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button><span class="mono" id="art-caption"></span><button type="button" id="art-next" aria-label="下一张"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button></div></div>
+  </dialog>
+  <dialog id="notice"><div class="dialog-inner"><button type="button" aria-label="关闭" data-dismiss class="icon-btn"><svg class="icon"><use href="#i-x"/></svg></button><div class="eyebrow mono">PORTFOLIO // INFO</div><h2 id="notice-title"></h2><p id="notice-body"></p></div></dialog>
+</body>
+</html>
