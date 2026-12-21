@@ -20,8 +20,8 @@
   Object.assign(labels.en,{collab:'COLLABORATIVE SHORT',concept:'CONCEPT SHORT',studies:'ANIMATION STUDIES',threeBlocks:'COLLABORATION / CONCEPT SHORT / STUDIES',collection:'3 CLIPS',theme:'Story & Theme',art:'Art Direction',team:'Team',contribution:'My contribution · Li Ruoyao',advisor:'Advisor',author:'Concept Design',coverAndDesign:'Cover & Character Design',atmosphere:'Mood Studies',openImage:'View artwork',closeImage:'Close artwork',prevImage:'Previous image',nextImage:'Next image',playClip:'Play study'});
   Object.assign(labels.zh,{profileTitle:'个人信息与联系',school:'院校 / 专业',graduation:'预计毕业',location:'现居',email:'邮箱',phone:'电话',twoChart:'二维动画子分类'});
   Object.assign(labels.en,{profileTitle:'PROFILE & CONTACT',school:'Education',graduation:'Expected graduation',location:'Based in',email:'Email',phone:'Phone',twoChart:'2D animation subcategories'});
-  Object.assign(labels.zh,{stills:'静帧作品',stillOpen:'浏览静帧作品'});
-  Object.assign(labels.en,{stills:'STILL ARTWORK',stillOpen:'Browse still artwork'});
+  Object.assign(labels.zh,{stills:'静帧作品',stillOpen:'浏览静帧作品',reelHeading:'作品预览',reelExplore:'向下滚动查看更多作品'});
+  Object.assign(labels.en,{stills:'STILL ARTWORK',stillOpen:'Browse still artwork',reelHeading:'WORK PREVIEW',reelExplore:'SCROLL FOR MORE WORK'});
   let lang='zh';
   try { if(localStorage.getItem('portfolio-lang')==='en')lang='en'; } catch (_) {}
   const t=key=>labels[lang][key]||key;
@@ -56,7 +56,21 @@
     const caption=el('div','card-caption'),text=el('div');const meta=p.kind==='studies'?t('collection'):`${p.kind==='collab'?'FILM':p.kind==='concept'?'TEASER':'SHOWREEL'} // ${p.duration||cfg.year}`;text.append(el('small','mono',meta),el('h3','',l(p.title)));
     const arrow=el('span','card-arrow');arrow.setAttribute('aria-hidden','true');arrow.append(svg('up','rest-arrow'),svg('right','hover-arrow'));caption.append(text,arrow);card.append(caption);return card;
   }
-  function filterLink(href,label,active){const a=el('a','filter-link',label);a.href=href;if(active)a.setAttribute('aria-current','page');return a;}
+  const magneticPointer=matchMedia('(any-hover: hover) and (any-pointer: fine)');
+  function filterLink(href,label,active){
+    const a=el('a','filter-link'),face=el('span','filter-face',label);
+    a.href=href;a.append(face);if(active)a.setAttribute('aria-current','page');
+    const reset=()=>{face.style.removeProperty('--magnet-x');face.style.removeProperty('--magnet-y');};
+    a.addEventListener('pointermove',e=>{
+      if(e.pointerType!=='mouse'||!magneticPointer.matches||reduced.matches)return;
+      const box=a.getBoundingClientRect();
+      const offset=(cursor,origin,size,factor,cap)=>Math.max(-cap,Math.min(cap,(cursor-origin-size*.5)*factor));
+      face.style.setProperty('--magnet-x',`${offset(e.clientX,box.left,box.width,.16,6).toFixed(2)}px`);
+      face.style.setProperty('--magnet-y',`${offset(e.clientY,box.top,box.height,.20,4).toFixed(2)}px`);
+    },{passive:true});
+    ['pointerleave','pointercancel','blur'].forEach(event=>a.addEventListener(event,reset));
+    return a;
+  }
   function updateArchive(filter,selection){
     const filters=$('filters'),archive=$('archive');
     const focused=filters.contains(document.activeElement)?document.activeElement.getAttribute('href'):null;

@@ -120,3 +120,24 @@ dialog{background:#101012;border:1px solid #373337;color:var(--text);padding:0;w
   .still-figure:hover{transform:translateY(-5px) scale(1.016)}
 }
 @media(prefers-reduced-motion:reduce){.still-art img.still-tint{display:none}}
+
+/* Showreel label sits outside the video; the scroll link leads to the full selection. */
+.reel-shell{margin-top:clamp(30px,5.2vw,72px)}
+.reel-heading{position:relative;display:flex;align-items:center;gap:.48em;margin:0 0 calc(clamp(11px,2.65vw,34px) + 10px);font:400 clamp(19px,3.5vw,38px)/1.15 var(--headline);letter-spacing:.055em}
+.reel-heading::before{content:'';width:.65em;height:2px;flex:none;background:var(--red)}
+.reel-foot{gap:8px 14px;flex-wrap:wrap;align-items:center}
+.reel-foot a{min-height:30px;color:#e1dde0;font-size:clamp(11px,1.55vw,15px);line-height:1.4;transition:color .2s}
+.reel-foot a:is(:hover,:focus-visible){color:#fff;text-decoration:underline;text-underline-offset:.3em}
+
+/* Move the face, not the link: the click target and spacing remain steady. */
+.filters .filter-row{gap:12px}
+.filters .filter-link,.filters .filter-link:is(:hover,[aria-current=page]){position:relative;padding:0;border:0;background:transparent;max-width:100%}
+.filter-face{min-height:inherit;display:inline-flex;align-items:center;justify-content:center;text-align:center;padding:8px 14px;border:1px solid var(--line);background:#100e11;transform:translate(var(--magnet-x,0px),var(--magnet-y,0px)) scale(var(--filter-scale,1));pointer-events:none}
+.filter-link:is(:hover,:focus-visible) .filter-face{border-color:#fa4b61;background:#381019}
+.filter-link[aria-current=page]{z-index:1}
+.filter-link[aria-current=page] .filter-face{--filter-scale:1.075;background:var(--red);border-color:var(--red);box-shadow:0 4px 16px #ff002938}
+@media(max-width:620px){.filter-face{padding-inline:10px}}
+@media(prefers-reduced-motion:no-preference){.filter-face{transition:transform .24s cubic-bezier(.2,.75,.25,1),background-color .18s,border-color .18s,box-shadow .18s}}
+@media(prefers-reduced-motion:reduce){.filter-face{transform:scale(var(--filter-scale,1))}}
+@media(hover:none){.filter-link:not([aria-current=page]):hover:not(:focus-visible) .filter-face{border-color:var(--line);background:#100e11}}
+

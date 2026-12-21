@@ -6,9 +6,9 @@
   <meta name="description" content="李若瑶的游戏动画作品集：二维动画、3D 写实与二次元角色动画、像素动画及实习经历。">
   <meta name="theme-color" content="#090909">
   <title>李若瑶 · Animation Portfolio</title>
-  <link rel="stylesheet" href="style.css?v=11">
+  <link rel="stylesheet" href="style.css?v=12">
   <script defer src="portfolio-data.js?v=11"></script>
-  <script defer src="site.js?v=11"></script>
+  <script defer src="site.js?v=12"></script>
 </head>
 <body>
   <svg class="symbol-bank" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -57,7 +57,8 @@
           <div class="hero-name" data-name>李若瑶</div>
           <div class="hero-role mono" data-role>游戏动画师</div>
           <p class="hero-copy" data-t="claim">赋予角色以灵魂，捕捉运动的纯粹张力。</p>
-          <div class="reel-shell">
+          <section class="reel-shell" aria-labelledby="reel-heading">
+            <h2 class="reel-heading" id="reel-heading" data-t="reelHeading">作品预览</h2>
             <div class="reel" id="reel">
               <video id="reel-video" muted loop playsinline preload="none" poster="assets/work-realistic.jpg" aria-label="动画作品集短片"></video>
               <div class="reel-shade" aria-hidden="true"></div>
@@ -71,8 +72,8 @@
                 <button id="fullscreen" type="button" aria-label="全屏"><svg class="icon"><use href="#i-full"/></svg></button>
               </div>
             </div>
-            <div class="reel-foot mono"><a href="#selected"><svg class="icon"><use href="#i-down"/></svg><span data-t="scroll">向下滚动</span></a><span>SHOWREEL // 2026</span></div>
-          </div>
+            <div class="reel-foot mono"><a href="#selected"><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg><span data-t="reelExplore">向下滚动查看更多作品</span></a><span>SHOWREEL // 2026</span></div>
+          </section>
         </div>
       </div>
       <div class="ticker-window" aria-label="2D Animation / 3D Character / Pixel Art"><div class="ticker"><div class="ticker-track" id="ticker-track" aria-hidden="true"></div></div></div>
@@ -146,8 +147,8 @@
       <div class="eyebrow mono">PROFILE // CONTACT</div>
       <h1 class="inner-title" id="profile-title" data-t="profileTitle">个人信息与联系</h1>
       <p class="internship-byline mono"><span data-name>李若瑶</span><span aria-hidden="true"> / </span><span data-role>游戏动画师</span></p>
-      <div class="profile-intro" id="profile-intro"></div>
       <div class="profile-panel"><dl class="profile-facts" id="profile-facts"></dl></div>
+      <div class="profile-intro" id="profile-intro"></div>
     </section>
     <section id="project" class="page inner-page wrap" hidden>
       <a href="#work" id="project-back" class="under-link project-back"><span aria-hidden="true">←</span> <span id="project-back-label">返回作品</span></a>
